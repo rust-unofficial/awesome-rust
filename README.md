@@ -1158,6 +1158,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 
 * Docker
   * [emk/rust-musl-builder](https://github.com/emk/rust-musl-builder) - Docker images for compiling static Rust binaries using musl-libc and musl-gcc, with static versions of useful C libraries
+  * [immanuwell/dockerfile-roast](https://github.com/immanuwell/dockerfile-roast) [[dockerfile-roast](https://crates.io/crates/dockerfile-roast)] - Dockerfile linter with 80+ rules, opinionated diagnostics, and a span-aware parser for heredocs and BuildKit syntax.
   * [kpcyrd/mini-docker-rust](https://github.com/kpcyrd/mini-docker-rust) - An example project for very small rust docker images
   * [lenra-io/dofigen](https://github.com/lenra-io/dofigen) [[dofigen](https://crates.io/crates/dofigen/)] - Dockerfile generator using a simplified description in YAML or JSON format ![Rust CI](https://github.com/lenra-io/dofigen/actions/workflows/build_ci.yml/badge.svg)
   * [liuchong/docker-rustup](https://github.com/liuchong/docker-rustup) - A multiple version (with musl tools) Rust Docker image
