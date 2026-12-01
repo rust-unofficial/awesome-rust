@@ -8,6 +8,8 @@ on:
       - main
   schedule:
     - cron: 0 0 * * *
+permissions:
+  contents: read
 env:
   CARGO_TERM_COLOR: always
 jobs:

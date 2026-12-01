@@ -3,6 +3,8 @@ on:
   pull_request_target:
     types: [opened, reopened, synchronize]
   workflow_dispatch:
+permissions:
+  contents: read
 jobs:
   automatic-approve:
     name: Automatic Approve
