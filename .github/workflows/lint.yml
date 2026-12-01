@@ -18,6 +18,8 @@ jobs:
     steps:
       - name: Checkout the repository
         uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - name: Markdown lint for README
         uses: addnab/docker-run-action@v3
         with:
@@ -32,6 +34,8 @@ jobs:
     steps:
       - name: Checkout the repository
         uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - name: Check for editorconfig violations
         uses: editorconfig-checker/action-editorconfig-checker@v3.0.0
 
@@ -41,6 +45,8 @@ jobs:
     steps:
       - name: Checkout the repository
         uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - name: Download mktoc
         run: |
           wget https://github.com/KevinGimbel/mktoc/releases/download/v5.1.1/mktoc-x86_64-unknown-linux-gnu.tar.gz
