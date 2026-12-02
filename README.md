@@ -1679,6 +1679,8 @@ See also [About Rust’s Machine Learning Community](https://medium.com/@autumn_
 * zstd
   * [gyscos/zstd-rs](https://github.com/gyscos/zstd-rs) - rust binding for the zstd compression library
   * [structured-world/structured-zstd](https://github.com/structured-world/structured-zstd) [[structured-zstd](https://crates.io/crates/structured-zstd)] - Pure-Rust Zstandard compression and decompression [![CI](https://github.com/structured-world/structured-zstd/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/structured-world/structured-zstd/actions/workflows/ci.yml)
+* zur
+  * [URU](https://github.com/sumatrasys/ZUR-URU) — Content-addressed `.zur` archiver with FastCDC deduplication, ML-KEM-1024 encryption, Cauchy Reed-Solomon parity, WAF=1.00 selective extraction, and the DungBeetle26 benchmark corpus.
 
 ### Computation
 
