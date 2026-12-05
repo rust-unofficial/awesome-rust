@@ -2176,6 +2176,7 @@ See also [Are we game yet?](https://arewegameyet.rs)
 
 [[graphics](https://crates.io/keywords/graphics)]
 
+* [emgyrz/colorsys.rs](https://github.com/emgyrz/colorsys.rs) [[colorsys](https://crates.io/crates/colorsys)] - Color conversion and manipulation: RGB, HSL, CMYK and ANSI 256 colors, hex and CSS strings, no_std [![CI](https://github.com/emgyrz/colorsys.rs/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/emgyrz/colorsys.rs/actions/workflows/tests.yml)
 * Fonts
   * [harfbuzz/harfrust](https://github.com/harfbuzz/harfrust) [[harfrust](https://crates.io/crates/harfrust)] - A port of HarfBuzz's text shaping engine to Rust
   * [redox-os/rusttype](https://github.com/redox-os/rusttype) - Alternative to libraries like FreeType
