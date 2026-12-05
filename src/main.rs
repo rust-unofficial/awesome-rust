@@ -771,7 +771,10 @@ async fn main() -> Result<()> {
                                 continue;
                             } else if CRATE_REGEX.is_match(&url) {
                                 let existing = popularity_data.cargo_downloads.get(&new_url);
-                                if let Some(downloads) = existing {
+                                // Download counts only go up, so a cached count is only reused once it passes
+                                if let Some(downloads) = existing
+                                    && *downloads >= MINIMUM_CARGO_DOWNLOADS
+                                {
                                     cargo_downloads = Some(*downloads);
                                 } else {
                                     let raw_downloads = get_downloads(&url).await;
