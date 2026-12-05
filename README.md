@@ -127,6 +127,7 @@ If you want to contribute, please read [this](CONTRIBUTING.md).
 
 * [ad-si/Woxi](https://github.com/ad-si/Woxi) [[woxi](https://crates.io/crates/woxi)] - An interpreter for the Wolfram Language powered by Rust.
 * [alacritty](https://github.com/alacritty/alacritty) - A cross-platform, GPU enhanced terminal emulator
+* [alecvs3/MossDL](https://github.com/alecvs3/MossDL) - Cross-platform Tauri download manager with a multi-connection Rust transfer core, userspace WireGuard/proxy per-download routing, and file-host exploration [![CI](https://github.com/alecvs3/MossDL/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/alecvs3/MossDL/actions/workflows/ci.yml)
 * [alexandrosnt/Reach](https://github.com/alexandrosnt/Reach) - Cross-platform SSH client for desktop and Android with SFTP, port forwarding, RDP, VNC and database tools, built with Tauri [![Build check](https://github.com/alexandrosnt/Reach/actions/workflows/build-check.yml/badge.svg?branch=main)](https://github.com/alexandrosnt/Reach/actions/workflows/build-check.yml)
 * [alexsergivan/kwant](https://github.com/alexsergivan/kwant) - Self-hosted team of AI bots in one binary, with spaces, handoffs, approvals and routines [![CI](https://github.com/alexsergivan/kwant/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/alexsergivan/kwant/actions/workflows/ci.yml)
 * [Andromeda](https://github.com/tryandromeda/andromeda) - JavaScript & TypeScript runtime built from the ground up in Rust 🦀 and powered by The Nova Engine.
