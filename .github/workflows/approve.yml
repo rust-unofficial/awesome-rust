@@ -3,13 +3,18 @@ on:
   pull_request_target:
     types: [opened, reopened, synchronize]
   workflow_dispatch:
+permissions:
+  contents: read
 jobs:
   automatic-approve:
     name: Automatic Approve
     runs-on: ubuntu-24.04
     steps:
+      # Because if we do a merge and this gets run at the same time as the Rust steps
+      # they haven't been created yet
+      - run: sleep 3
       - name: Automatic Approve
-        uses: mheap/automatic-approve-action@v1.1.0
+        uses: mheap/automatic-approve-action@v1.2.1
         with:
           token: ${{ secrets.TOKEN_FOR_GITHUB }}
           workflows: "rust.yml,lint.yml"
