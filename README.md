@@ -839,6 +839,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [ynqa/jnv](https://github.com/ynqa/jnv) - Interactive JSON filter using jq [![ci](https://github.com/ynqa/jnv/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ynqa/jnv/actions/workflows/ci.yml)
 * [ynqa/logu](https://github.com/ynqa/logu) - Extract patterns from (streaming) unstructured log messages [![ci](https://github.com/ynqa/logu/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ynqa/logu/actions/workflows/ci.yml)
 * [ynqa/sig](https://github.com/ynqa/sig) - Interactive grep (for streaming) [![ci](https://github.com/ynqa/sig/actions/workflows/ci.yml/badge.svg)](https://github.com/ynqa/sig/actions/workflows/ci.yml)
+* [yuefdev/ssd-sentinel](https://github.com/yuefdev/ssd-sentinel) - SSD & HDD health monitor, SMART diagnostics, disk benchmark, LBA surface scanner, and read-only NTFS file recovery desktop app for Windows [![CI](https://github.com/yuefdev/ssd-sentinel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yuefdev/ssd-sentinel/actions/workflows/ci.yml)
 * [ziuus/orbit-tui](https://github.com/ziuus/orbit-tui) - High-performance terminal workspace and system monitor with WASM plugins [![ci](https://github.com/ziuus/orbit-tui/actions/workflows/ci.yml/badge.svg)](https://github.com/ziuus/orbit-tui/actions/workflows/ci.yml)
 
 ### Task scheduling
