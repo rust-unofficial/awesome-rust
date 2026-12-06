@@ -1149,6 +1149,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
   * [cargo-update](https://crates.io/crates/cargo-update) - cargo subcommand for checking and applying updates to installed executables
   * [cargo-watch](https://crates.io/crates/cargo-watch) - utility for cargo to compile projects when sources change
   * [dtolnay/cargo-expand](https://github.com/dtolnay/cargo-expand) - Expand macros in your source code
+  * [liuchong/cargo-x](https://github.com/liuchong/cargo-x) [[cargo-x](https://crates.io/crates/cargo-x)] - A lightweight cargo subcommand to run project-defined commands. [![Build status](https://github.com/liuchong/cargo-x/actions/workflows/rust.yml/badge.svg?branch=master)](https://github.com/liuchong/cargo-x/actions/workflows/rust.yml)
 * CMake
   * [Devolutions/CMakeRust](https://github.com/Devolutions/CMakeRust) - useful for integrating a Rust library into a CMake project
   * [SiegeLord/RustCMake](https://github.com/SiegeLord/RustCMake) - an example project showing usage of CMake with Rust
