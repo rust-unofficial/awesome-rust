@@ -457,6 +457,7 @@ See also [Games Made With Piston](https://github.com/PistonDevelopers/piston/wik
 * [citybound](https://github.com/citybound/citybound) - The city sim you deserve
 * [cristicbz/rust-doom](https://github.com/cristicbz/rust-doom) - A renderer for Doom, may progress to being a playable game
 * [dinukasal/aoe-rs](https://github.com/dinukasal/aoe-rs) - A playable isometric real-time strategy game in the spirit of Age of Empires, built with macroquad.
+* [dinukasal/fs-rs](https://github.com/dinukasal/fs-rs) - A flight simulator written from scratch in Rust with macroquad, with a 6-DOF flight model and procedurally generated terrain.
 * [doukutsu-rs](https://github.com/doukutsu-rs/doukutsu-rs) - Reimplementation of Cave Story engine with some enhancements.
 * [garkimasera/gaia-maker](https://github.com/garkimasera/gaia-maker) - Planet and terraforming simulation game
 * [garkimasera/rusted-ruins](https://github.com/garkimasera/rusted-ruins) - Extensible open world rogue like game with pixel art
