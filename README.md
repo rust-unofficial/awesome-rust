@@ -212,6 +212,7 @@ If you want to contribute, please read [this](CONTRIBUTING.md).
 * [wasmer](https://github.com/wasmerio/wasmer) - A safe and fast WebAssembly runtime supporting WASI and Emscripten [![Build Status](https://github.com/wasmerio/wasmer/actions/workflows/build.yml/badge.svg)](https://github.com/wasmerio/wasmer/actions)
 * [Weld](https://github.com/serayuzgur/weld) - Full fake REST API generator
 * [wezterm](https://github.com/wezterm/wezterm) - A GPU-accelerated cross-platform terminal emulator and multiplexer
+* [yungSNAT/reformed-agent](https://github.com/yungSNAT/reformed-agent) - A Rust port of Hermes Agent: an autonomous AI agent for the terminal and chat platforms that installs as a Rust binary and needs no Python or Node.js runtime [![CI](https://github.com/yungSNAT/reformed-agent/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yungSNAT/reformed-agent/actions/workflows/ci.yml)
 * [zellij](https://github.com/zellij-org/zellij) - A terminal multiplexer (workspace) with batteries included
 * [Zephyr](https://github.com/Juwan-Hwang/Zephyr) - A modern, lightweight, and secure Mihomo (Clash Meta) GUI client built with Tauri. [![Security Audit](https://github.com/Juwan-Hwang/Zephyr/actions/workflows/security.yml/badge.svg)](https://github.com/Juwan-Hwang/Zephyr/actions/workflows/security.yml)
 * [Zfinix/another](https://github.com/Zfinix/another) - Desktop app built with Tauri that mirrors and controls Android phones from macOS, Linux and Windows, with a local MCP server that lets AI agents drive the phone
