@@ -1,0 +1,31 @@
+name: Plumber
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  plumber:
+    name: Check the workflows
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      # Plumber reads the workflow states and one run log to prove what
+      # the default token can do. Without it that part stays unknown.
+      actions: read
+      # The findings go to the Security tab as SARIF.
+      security-events: write
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: getplumber/plumber@v0.7.28
+        with:
+          # Fails under 85 points, so one small finding does not block a PR.
+          min-points: 85
+          # Code Scanning refuses SARIF from a fork's pull request.
+          upload-sarif: ${{ github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository }}

@@ -9,6 +9,9 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'addnab/docker-run-action@v3'
         - 'editorconfig-checker/action-editorconfig-checker@v3.0.0'
+    '.github/workflows/plumber.yml':
+        - 'actions/checkout@v7.0.1'
+        - 'getplumber/plumber@v0.7.28'
     '.github/workflows/pr_tidyup.yml':
         - 'actions/checkout@v7.0.1'
         - 'swatinem/rust-cache@v2.9.3'
@@ -27,6 +30,11 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
+    'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9':
+        ref: 'v7.0.2'
+        commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
+        owner_id: 44036562
+        repo_id: 192625955
     'addnab/docker-run-action@v3':
         ref: 'v3'
         commit: 'sha1-4f65fabd2431ebc8d299f8e5a018d79a769ae185'
@@ -37,6 +45,19 @@ dependencies:
         commit: 'sha1-51f63319f592f97930c73d9c46184d20bd206393'
         owner_id: 26415196
         repo_id: 297874902
+    'getplumber/plumber@v0.7.28':
+        ref: 'v0.7.28'
+        commit: 'sha1-f4a17c9125bcd3e401eb2400e025e53844c1e80f'
+        owner_id: 255179076
+        repo_id: 1137327132
+        uses:
+            - 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9'
+            - 'github/codeql-action@6f2ac81f5cd81fe351a197ba0b00d91d03cd2aee'
+    'github/codeql-action@6f2ac81f5cd81fe351a197ba0b00d91d03cd2aee':
+        ref: 'v4.39.0'
+        commit: 'sha1-6f2ac81f5cd81fe351a197ba0b00d91d03cd2aee'
+        owner_id: 9919
+        repo_id: 259445878
     'mheap/automatic-approve-action@v1.2.1':
         ref: 'v1.2.1'
         commit: 'sha1-3aa3fadcffe0603bea4a8e227087b135ee94fedd'
