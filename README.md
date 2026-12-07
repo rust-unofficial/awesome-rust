@@ -366,6 +366,7 @@ If you want to contribute, please read [this](CONTRIBUTING.md).
 * [whispem/minikv](https://github.com/whispem/minikv) - Distributed, multi-tenant key-value and object store with Raft consensus, WAL durability, time-series API, vector search, and S3-compatible endpoints. Production-oriented with Helm chart, Grafana dashboards, and Python SDK. [![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)](.github/workflows/ci.yml)
 * [WooriDB](https://github.com/naomijub/wooridb) - General purpose time serial database inspired by Crux and Datomic.
 * [xerj-org/xerj](https://github.com/xerj-org/xerj) - Search engine for AI agents in one binary: BM25, vector and hybrid search over an Elasticsearch-compatible API, with a built-in MCP server
+* [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 20.45M+ structured CSV datasets across 121 families and 28 languages via REST API and MCP.
 
 ### Embedded
 
