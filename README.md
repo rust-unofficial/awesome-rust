@@ -275,6 +275,7 @@ If you want to contribute, please read [this](CONTRIBUTING.md).
 * [linera-io/linera-protocol](https://github.com/linera-io/linera-protocol) - A decentralized blockchain infrastructure designed for highly scalable, low-latency Web3 applications [![Build Status](https://github.com/linera-io/linera-protocol/actions/workflows/rust.yml/badge.svg)](https://github.com/linera-io/linera-protocol/actions/workflows/rust.yml)
 * [near/nearcore](https://github.com/near/nearcore) - decentralized smart-contract platform for low-end mobile devices.
 * [Nervos CKB](https://github.com/nervosnetwork/ckb) - Nervos CKB is a public permissionless blockchain, the common knowledge layer of Nervos network.
+* [nirvagold/rustywallet](https://github.com/nirvagold/rustywallet) [[rustywallet-keys](https://crates.io/crates/rustywallet-keys)] - Modular Bitcoin wallet toolkit (28 crates), 21-command CLI, and non-custodial MCP server supporting BIP39/HD, descriptors, Taproot vaults, MuSig2, FROST, Silent Payments, PSBT v2, Coldcard BBQr QRs, BOLT11/12, and Electrum. [![CI](https://github.com/nirvagold/rustywallet/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/nirvagold/rustywallet/actions/workflows/ci.yml)
 * [opensea-rs](https://github.com/gakonst/opensea-rs) - Bindings & CLI to the Opensea API and Contracts.
 * [Parity-Bitcoin](https://github.com/paritytech/parity-bitcoin) - The Parity Bitcoin client
 * [Phala-Network/phala-blockchain](https://github.com/Phala-Network/phala-blockchain) - Confidential smart contract blockchain based on Intel SGX and Substrate
