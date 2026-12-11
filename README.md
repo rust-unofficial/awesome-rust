@@ -1135,6 +1135,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 
 ### Build system
 
+* [alex09x/mitts](https://github.com/alex09x/mitts) [[mitts](https://crates.io/crates/mitts)] - Rust build system with a machine-wide, content-addressed cache of compiled dependencies shared across projects, worktrees and branches; reads Cargo.toml and Cargo.lock [![CI](https://github.com/alex09x/mitts/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/alex09x/mitts/actions/workflows/ci.yml)
 * [better-fullstack](https://github.com/Marve10s/Better-Fullstack) - End-to-end fullstack scaffolding tool supporting Rust (Axum, Actix Web, Leptos, Dioxus, SeaORM, SQLx, tonic, async-graphql) alongside TypeScript, Go, and Python — code ready for you or your AI agent.
 * [Cargo](https://crates.io/) - the Rust package manager
   * [cargo-all-features](https://github.com/frewsxcv/cargo-all-features) - A configurable subcommand to simplify testing, building and much more for all combinations of features [![CI](https://github.com/frewsxcv/cargo-all-features/actions/workflows/ci.yml/badge.svg)](https://github.com/frewsxcv/cargo-all-features/actions/workflows/ci.yml)
