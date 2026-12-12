@@ -2207,6 +2207,7 @@ See also [Are we game yet?](https://arewegameyet.rs)
 
 [[graphics](https://crates.io/keywords/graphics)]
 
+* [xuwid/cine](https://github.com/xuwid/cine) - Tiny path-traced cinematic renderer: scene-as-JSON, video-to-mocap retargeting onto rigged glTF, MCP server for agents. CPU-only.
 * [emgyrz/colorsys.rs](https://github.com/emgyrz/colorsys.rs) [[colorsys](https://crates.io/crates/colorsys)] - Color conversion and manipulation: RGB, HSL, CMYK and ANSI 256 colors, hex and CSS strings, no_std [![CI](https://github.com/emgyrz/colorsys.rs/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/emgyrz/colorsys.rs/actions/workflows/tests.yml)
 * Fonts
   * [harfbuzz/harfrust](https://github.com/harfbuzz/harfrust) [[harfrust](https://crates.io/crates/harfrust)] - A port of HarfBuzz's text shaping engine to Rust
