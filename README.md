@@ -126,6 +126,7 @@ If you want to contribute, please read [this](CONTRIBUTING.md).
 ## Applications
 
 * [ad-si/Woxi](https://github.com/ad-si/Woxi) [[woxi](https://crates.io/crates/woxi)] - An interpreter for the Wolfram Language powered by Rust.
+* [adramelech/MyXterm](https://github.com/adramelech/MyXterm) - Cross-platform SSH, SFTP, RDP, telnet and serial workstation with a saved-sessions tree, in the style of MobaXterm, built with GPUI [![CI](https://github.com/adramelech/MyXterm/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/adramelech/MyXterm/actions/workflows/ci.yml)
 * [alacritty](https://github.com/alacritty/alacritty) - A cross-platform, GPU enhanced terminal emulator
 * [alecvs3/MossDL](https://github.com/alecvs3/MossDL) - Cross-platform Tauri download manager with a multi-connection Rust transfer core, userspace WireGuard/proxy per-download routing, and file-host exploration [![CI](https://github.com/alecvs3/MossDL/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/alecvs3/MossDL/actions/workflows/ci.yml)
 * [alexandrosnt/Reach](https://github.com/alexandrosnt/Reach) - Cross-platform SSH client for desktop and Android with SFTP, port forwarding, RDP, VNC and database tools, built with Tauri [![Build check](https://github.com/alexandrosnt/Reach/actions/workflows/build-check.yml/badge.svg?branch=main)](https://github.com/alexandrosnt/Reach/actions/workflows/build-check.yml)
