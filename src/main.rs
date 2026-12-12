@@ -873,6 +873,12 @@ async fn main() -> Result<()> {
                     list_item.push_str(&code);
                 }
             }
+            // A line break inside an item renders as whitespace, so keep it as a space.
+            Event::SoftBreak | Event::HardBreak => {
+                if in_list_item {
+                    list_item.push(' ');
+                }
+            }
             Event::End(tag) => {
                 match tag {
                     Tag::Heading(_) => {
