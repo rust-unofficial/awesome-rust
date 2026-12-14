@@ -29,7 +29,9 @@ async fn main() -> Result<()> {
     }
     info!("{} open PRs", prs.items.len());
     for pr in prs {
-        if pr.title.contains("RustChain") {
+        if let Some(title) = pr.title
+            && title.contains("RustChain")
+        {
             info!("PR {} is a RustChain PR, closing", pr.number);
             issues
                 .create_comment(pr.number, "From the tidyup bot: this PR is being automatically closed due to the spam from RustChain. Please do not open more PRs for this, they will be closed as well.")

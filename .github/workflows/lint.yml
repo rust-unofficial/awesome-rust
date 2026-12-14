@@ -8,25 +8,34 @@ on:
     branches:
       - main
 
+permissions:
+  contents: read
+
 jobs:
   lint-md:
     runs-on: ubuntu-24.04
     name: Lint Markdown content
     steps:
       - name: Checkout the repository
-        uses: actions/checkout@v7
-      - name: Markdown lint for README
-        uses: docker://avtodev/markdown-lint:v1
+        uses: actions/checkout@v7.0.1
         with:
-          config: ./.markdownlint.json
-          args: ./README.md
+          persist-credentials: false
+      - name: Markdown lint for README
+        uses: addnab/docker-run-action@v3
+        with:
+          image: ghcr.io/igorshubovych/markdownlint-cli:v0.50.1
+          options: -v ${{ github.workspace }}:/work
+          run: |
+            markdownlint -c /work/.markdownlint.json /work/README.md
 
   lint-editorconfig:
     runs-on: ubuntu-24.04
     name: Lint for editorconfig violations
     steps:
       - name: Checkout the repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
       - name: Check for editorconfig violations
         uses: editorconfig-checker/action-editorconfig-checker@v3.0.0
 
@@ -35,7 +44,9 @@ jobs:
     name: Lint for Table of Contents
     steps:
       - name: Checkout the repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
       - name: Download mktoc
         run: |
           wget https://github.com/KevinGimbel/mktoc/releases/download/v5.1.1/mktoc-x86_64-unknown-linux-gnu.tar.gz

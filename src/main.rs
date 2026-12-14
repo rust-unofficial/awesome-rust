@@ -64,7 +64,6 @@ lazy_static! {
         "https://opcfoundation.org/about/opc-technologies/opc-ua/",
         "https://arangodb.com",
         "https://git.sr.ht/~lessa/pepper",
-        "https://git.sr.ht/~pyrossh/rust-embed",
         "https://www.gnu.org/software/emacs/",
         "http://www.gnu.org/software/gsl/",
         "https://labex.io/skilltrees/rust",
@@ -272,6 +271,7 @@ fn github_follow_redirect(
 #[derive(Deserialize, Debug)]
 struct GitHubStars {
     stargazers_count: u32,
+    archived: bool,
 }
 
 type GitHubLanguageInfo = HashMap<String, usize>;
@@ -329,7 +329,13 @@ async fn get_stars(github_url: &str) -> Option<u32> {
                     return None;
                 }
             };
-            Some(data.stargazers_count)
+            // Don't count archived ones
+            if data.archived {
+                info!("Ignoring stars for {github_url} because it's archived");
+                Some(0)
+            } else {
+                Some(data.stargazers_count)
+            }
         }
     }
 }
@@ -765,7 +771,10 @@ async fn main() -> Result<()> {
                                 continue;
                             } else if CRATE_REGEX.is_match(&url) {
                                 let existing = popularity_data.cargo_downloads.get(&new_url);
-                                if let Some(downloads) = existing {
+                                // Download counts only go up, so a cached count is only reused once it passes
+                                if let Some(downloads) = existing
+                                    && *downloads >= MINIMUM_CARGO_DOWNLOADS
+                                {
                                     cargo_downloads = Some(*downloads);
                                 } else {
                                     let raw_downloads = get_downloads(&url).await;
