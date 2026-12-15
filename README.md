@@ -525,6 +525,7 @@ See also [Games Made With Piston](https://github.com/PistonDevelopers/piston/wik
 * [storytold/lightcraft](https://github.com/storytold/lightcraft) - An open-source, clean-room reimplementation of Adobe Lightroom in pure Rust.
 * [storytold/vectorcraft](https://github.com/storytold/vectorcraft) - An open-source, clean-room reimplementation of Adobe Illustrator, built in pure Rust.
 * [visioncortex/vtracer](https://github.com/visioncortex/vtracer) [[vtracer](https://crates.io/crates/vtracer)] - A raster to vector graphics converter (jpg/png to svg).
+* [yurijmikhalevich/rclip](https://github.com/yurijmikhalevich/rclip) - Search folders of images by what they contain, using natural language or an example image, locally from the terminal. [![validate](https://github.com/yurijmikhalevich/rclip/actions/workflows/validate.yaml/badge.svg?branch=main)](https://github.com/yurijmikhalevich/rclip/actions/workflows/validate.yaml)
 
 ### Industrial automation
 
