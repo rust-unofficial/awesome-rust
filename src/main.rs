@@ -104,7 +104,6 @@ lazy_static! {
         "https://github.com/andoriyu/uclicious", // FIXME: CI hack. the crate has a higher count, but we don't refresh.
         "https://marketplace.visualstudio.com/items?itemName=fill-labs.dependi", // marketplace link , but also has enough stars
         "https://github.com/TraceMachina/nativelink", // 1.4k stars, probably broken because @palfrey now works for them...
-        "https://github.com/arisqz/PS5-GameLauncher", // added per alternative popularity metrics clause (>2,800 GitHub Releases downloads: https://github.com/arisqz/PS5-GameLauncher/releases)
         "https://www.repoflow.io", // added per discussion in the RepoFlow pull request: https://github.com/rust-unofficial/awesome-rust/pull/2054 (see package downloads: https://app.repoflow.io/repoflow-public/package/f429fabf-6289-49c2-acd9-791b39eac746)
         "https://framagit.org/ppom/reaction", // has 56 stars at time of writing
         "https://github.com/shleder/vetto", // added per alternative popularity metrics clause (>8,000 monthly downloads on npm: https://www.npmjs.com/package/@shledery/vetto)
