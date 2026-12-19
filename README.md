@@ -997,6 +997,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [YAKC](https://github.com/iammodev/YAKC) - Cross-platform keystroke & mouse-click visualizer for screencasts, streaming, and presentations. Works on Windows, macOS, and Linux (X11 & Wayland). [![CI](https://github.com/iammodev/YAKC/actions/workflows/ci.yml/badge.svg)](https://github.com/iammodev/YAKC/actions/workflows/ci.yml)
 * [YueMiyuki/Risuko](https://github.com/YueMiyuki/Risuko) - A full-featured download manager. [![Release-Badge](https://github.com/YueMiyuki/Risuko/actions/workflows/release.yml/badge.svg)](https://github.com/YueMiyuki/Risuko/actions/workflows/release.yml)
 * [zerx-lab/FluxDown](https://github.com/zerx-lab/FluxDown) - A multi-protocol download manager with a Rust/Tokio engine, supporting HTTP/FTP, BitTorrent, eD2K, HLS and DASH, with IDM-style dynamic segmentation, browser extensions and an aria2-compatible JSON-RPC endpoint.
+* [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) - Native Apple AirDrop (AWDL), Android Quick Share, Xiaomi Interconnectivity, and LocalSend on Windows over your laptop's built-in Wi-Fi card without dropping offline. [![Build](https://github.com/zheznanohana/nekodrop/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/zheznanohana/nekodrop/actions/workflows/build.yml)
 
 ### Video
 
