@@ -81,7 +81,6 @@ lazy_static! {
         "https://pijul.org", // Uses it's own VCS at https://nest.pijul.com/pijul/pijul with 190 stars at last check
         "https://gitlab.com/veloren/veloren", // No direct gitlab support, but >1000 stars there
         "https://gitlab.redox-os.org/redox-os/redox", // 394 stars
-        "https://amp.rs", // https://github.com/jmacdonald/amp has 2.9k stars
         "https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb", // > 350k downloads
         "https://gitpod.io", // https://github.com/gitpod-io/gitpod has 4.7k stars
         "https://wiki.gnome.org/Apps/Builder", // https://gitlab.gnome.org/GNOME/gnome-builder has 133 stars
