@@ -325,6 +325,7 @@ If you want to contribute, please read [this](CONTRIBUTING.md).
 * [HelixDB](https://github.com/HelixDB/helix-db) - A powerful, graph-vector database for intelligent data storage for RAG and AI
 * [Hiqlite](https://github.com/sebadob/hiqlite) - highly-available, embeddable, raft-based SQLite + cache
 * [hydra-db/hydradb](https://github.com/hydra-db/hydradb) - Object-store-native distributed graph database with OpenCypher queries, GraphBLAS traversal, and Neo4j-compatible Bolt connectivity.
+* [igor-alexandrov/tabletist](https://github.com/igor-alexandrov/tabletist) - A fast, native database client for PostgreSQL, MySQL, MariaDB, SQLite, BigQuery, Redis and CSV/Parquet/JSON/Excel files, built with egui for Linux, macOS and Windows. [![CI](https://github.com/igor-alexandrov/tabletist/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/igor-alexandrov/tabletist/actions/workflows/ci.yml)
 * [indradb](https://crates.io/crates/indradb) - Graph database
 * [JetSquirrel/DuckLocal](https://github.com/JetSquirrel/DuckLocal) - A native desktop workspace for querying CSV, Parquet, JSON, Excel and DuckDB files with SQL, built on DuckDB and GPUI, with charts, dashboards and a headless JSON CLI [![CI](https://github.com/JetSquirrel/DuckLocal/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/JetSquirrel/DuckLocal/actions/workflows/ci.yml)
 * [KiteSQL](https://github.com/KipData/KiteSQL) - SQL as a Function for Rust
