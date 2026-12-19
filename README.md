@@ -2101,6 +2101,7 @@ See also [About Rust’s Machine Learning Community](https://medium.com/@autumn_
   * [yaserde](https://github.com/luminvent/yaserde) - Yet Another Serializer/Deserializer specialized for XML
 * YAML
   * [chyh1990/yaml-rust](https://github.com/chyh1990/yaml-rust) - The missing YAML 1.2 implementation.
+  * [recursive-ai-oss/oneyaml-rust](https://github.com/recursive-ai-oss/oneyaml-rust) [[oneyaml](https://crates.io/crates/oneyaml)] - serde and lossless, comment-preserving editing for YAML 1.2 from one parser [![CI](https://github.com/recursive-ai-oss/oneyaml-rust/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/recursive-ai-oss/oneyaml-rust/actions/workflows/ci.yml)
   * [saphyr](https://github.com/saphyr-rs/saphyr) - A set of crates dedicated to parsing YAML.
   * [serde-saphyr](https://github.com/bourumir-wyngs/serde-saphyr) - YAML (de)serializer for Serde, emphasizing panic-free parsing and good error reporting [![crates.io](https://img.shields.io/crates/d/serde-saphyr.svg)](https://crates.io/crates/serde-saphyr)
 
