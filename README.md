@@ -464,6 +464,7 @@ See also [Payments](#payments) applications.
 See also [Games Made With Piston](https://github.com/PistonDevelopers/piston/wiki/Games-Made-With-Piston).
 
 * [1homsi/thehumanbox](https://github.com/1homsi/thehumanbox) - A browser civilization sandbox where tribes invent their own languages, cultures and beliefs, compiled to WebAssembly
+* [arisqz/PS5-GameLauncher](https://github.com/arisqz/PS5-GameLauncher) - A controller-first PS5-style game launcher, unifying Steam, Epic Games, Xbox, Ubisoft Connect and 9 emulators with trophies and an in-game overlay
 * [buxx/OpenCombat](https://github.com/buxx/OpenCombat) - A realtime 2nd world war tactical game
 * [chess-tui](https://github.com/thomas-mauran/chess-tui) - A Chess TUI implementation ♟️
 * [citybound](https://github.com/citybound/citybound) - The city sim you deserve
