@@ -501,6 +501,7 @@ See also [Games Made With Piston](https://github.com/PistonDevelopers/piston/wik
 * [daugf2527/maiyulao-cad](https://github.com/daugf2527/maiyulao-cad) - A pure-Rust MCP server and CLI that lets AI agents read, draw, edit and measure DWG/DXF drawings without AutoCAD or ODA; quantity takeoff, drawing audit and vector PDF export.
 * [dps/rust-raytracer](https://github.com/dps/rust-raytracer) - An implementation of a very simple raytracer based on Ray Tracing in One Weekend by Peter Shirley.
 * [flxzt/rnote](https://github.com/flxzt/rnote) - Sketch and take handwritten notes.
+* [hridaya423/kelvin](https://github.com/hridaya423/kelvin) - Free, open-source (GPL-3.0) PCB design suite rewritten in Rust that opens and saves KiCad 10 projects, with a single wgpu window, built-in native autorouter, and optional MCP server.
 * [ivanceras/svgbob](https://github.com/ivanceras/svgbob) - converts ASCII diagrams into SVG graphics
 * [jangtrinh/design-os-studio](https://github.com/jangtrinh/design-os-studio) - GPU-accelerated interface design studio that opens and saves .fig files locally and exposes the open file to coding agents through an MCP server.
 * [Limeth/euclider](https://github.com/Limeth/euclider) - A real-time 4D CPU ray tracer
