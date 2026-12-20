@@ -223,6 +223,7 @@ If you want to contribute, please read [this](CONTRIBUTING.md).
 * [Zephyr](https://github.com/Juwan-Hwang/Zephyr) - A modern, lightweight, and secure Mihomo (Clash Meta) GUI client built with Tauri. [![Security Audit](https://github.com/Juwan-Hwang/Zephyr/actions/workflows/security.yml/badge.svg)](https://github.com/Juwan-Hwang/Zephyr/actions/workflows/security.yml)
 * [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) - Personal AI assistant that runs as a single binary on your own machine, with your own LLM keys or local models, reachable over 30+ chat channels, and asking for approval before risky actions [![CI](https://github.com/zeroclaw-labs/zeroclaw/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/zeroclaw-labs/zeroclaw/actions/workflows/ci.yml)
 * [Zfinix/another](https://github.com/Zfinix/another) - Desktop app built with Tauri that mirrors and controls Android phones from macOS, Linux and Windows, with a local MCP server that lets AI agents drive the phone
+* [zhitongblog/unterm](https://github.com/zhitongblog/unterm) - Pure-Rust GPU terminal emulator and agent runtime for Claude Code, Codex CLI, and Antigravity, with Git worktree orchestration, synchronized output, and a 165-tool local MCP server [![CI](https://github.com/zhitongblog/unterm/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/zhitongblog/unterm/actions/workflows/ci.yml)
 
 ### Audio and Music
 
