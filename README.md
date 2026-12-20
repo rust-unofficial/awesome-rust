@@ -500,6 +500,7 @@ See also [Games Made With Piston](https://github.com/PistonDevelopers/piston/wik
 
 ### Graphics
 
+* [aliumutidiz/frame-rust](https://github.com/aliumutidiz/frame-rust) - Windows 10/11 live wallpaper engine written in Rust (wgpu/DX12) supporting Wallpaper Engine 2D/3D scenes, Live2D, video, web, and application wallpapers. [![CI](https://github.com/aliumutidiz/frame-rust/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/aliumutidiz/frame-rust/actions/workflows/ci.yml)
 * [daugf2527/maiyulao-cad](https://github.com/daugf2527/maiyulao-cad) - A pure-Rust MCP server and CLI that lets AI agents read, draw, edit and measure DWG/DXF drawings without AutoCAD or ODA; quantity takeoff, drawing audit and vector PDF export.
 * [dps/rust-raytracer](https://github.com/dps/rust-raytracer) - An implementation of a very simple raytracer based on Ray Tracing in One Weekend by Peter Shirley.
 * [flxzt/rnote](https://github.com/flxzt/rnote) - Sketch and take handwritten notes.
@@ -653,6 +654,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [murray17/rovai-ai](https://github.com/murray17/rovai-ai) - Desktop and web workspace for coding agent teams, with a Rust core for task coordination, execution tracking, and collaborative memory. [![Full check](https://github.com/murray17/rovai-ai/actions/workflows/full-check.yml/badge.svg?branch=main)](https://github.com/murray17/rovai-ai/actions/workflows/full-check.yml)
 * [muvon/octomind](https://github.com/muvon/octomind) - Open-source AI agent runtime CLI with 48+ specialist agents, MCP host with dynamic server registration, multi-provider support (13+ LLMs), and adaptive context compression for 4+ hour sessions.
 * [naxhq/NexQ](https://github.com/naxhq/NexQ) - Live transcription of both sides of a call, with answers from your own notes, for Windows, macOS and Linux. [![CI](https://github.com/naxhq/NexQ/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/naxhq/NexQ/actions/workflows/ci.yml)
+* [NeuralNomadsAI/CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - Native Rust client for OpenCode V2 built with Rune. Run parallel coding sessions in Git worktrees, review diffs, and manage sessions from a phone. [![Develop Pre-Release](https://github.com/NeuralNomadsAI/CodeNomad/actions/workflows/dev-release.yml/badge.svg?branch=dev)](https://github.com/NeuralNomadsAI/CodeNomad/actions/workflows/dev-release.yml)
 * [ogulcancelik/herdr](https://github.com/ogulcancelik/herdr) - Terminal multiplexer designed for AI coding agents. Run multiple agents in one terminal with real terminal views, agent state detection (blocked/working/done), workspaces, tabs, and persistent sessions. Single Rust binary with detach/reattach support.
 * [ParthJadhav/Verve](https://github.com/ParthJadhav/Verve) - A macOS launcher for searching apps, files and folders and evaluating expressions.
 * [pier-cli/pier](https://github.com/pier-cli/pier) - A central repository to manage (add, search metadata, etc.) all your one-liners, scripts, tools, and CLIs
