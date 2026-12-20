@@ -108,6 +108,7 @@ lazy_static! {
         "https://github.com/shleder/vetto", // added per alternative popularity metrics clause (>8,000 monthly downloads on npm: https://www.npmjs.com/package/@shledery/vetto)
         "https://github.com/Ekin-Kahraman/rustscenic", // 3,557 PyPI downloads excluding mirrors, 2026-05-06 to 2026-10-25: https://pypistats.org/api/packages/rustscenic/overall?mirrors=false
         "https://github.com/pygrpc/pygrpc-native", // 5,685 PyPI downloads excluding mirrors, 2026-10-24 to 2026-11-10: https://pypistats.org/api/packages/pygrpc-native/overall?mirrors=false
+        "https://depot.dev/docs/packages/cargo", // closed-source hosted Cargo registry, so no repo to count; Depot's CLI (https://github.com/depot/cli) has >200 stars
     ].iter().map(|s| s.to_string()).collect();
 
     // Overrides for rust percentage. Most of these are "this is a tool for rust, but not written in rust", or closed source
@@ -135,6 +136,7 @@ lazy_static! {
         "https://github.com/jameysharp/corrode",
         "https://github.com/ozkriff/awesome-quads",
         "https://github.com/rofrol/awesome-wgpu",
+        "https://depot.dev/docs/packages/cargo", // closed-source hosted Cargo registry
     ].iter().map(|s| s.to_string()).collect();
 }
 
