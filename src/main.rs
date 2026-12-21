@@ -109,6 +109,7 @@ lazy_static! {
         "https://github.com/Ekin-Kahraman/rustscenic", // 3,557 PyPI downloads excluding mirrors, 2026-05-06 to 2026-10-25: https://pypistats.org/api/packages/rustscenic/overall?mirrors=false
         "https://github.com/pygrpc/pygrpc-native", // 5,685 PyPI downloads excluding mirrors, 2026-10-24 to 2026-11-10: https://pypistats.org/api/packages/pygrpc-native/overall?mirrors=false
         "https://github.com/Squirreljetpack/fist", // >2,000 npm downloads (https://www.npmjs.com/package/@squirreljetpack/fist) and >800 GitHub release downloads
+        "https://github.com/dfbustosus/llmrace", // 4,901 PyPI downloads excluding mirrors, 2026-11-25 to 2026-12-20: https://pypistats.org/api/packages/llmrace/overall?mirrors=false
     ].iter().map(|s| s.to_string()).collect();
 
     // Overrides for rust percentage. Most of these are "this is a tool for rust, but not written in rust", or closed source
