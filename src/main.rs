@@ -97,6 +97,7 @@ lazy_static! {
         "https://crates.io", // This one gets a free pass :)
         "https://cloudsmith.com/product/formats/cargo-registry", // First private cargo registry (https://cloudsmith.com/blog/worlds-first-private-cargo-registry-w-cloudsmith-rust/) and not much in the way of other options yet. See also https://github.com/rust-unofficial/awesome-rust/pull/1141#discussion_r688711555
         "https://gitlab.com/ttyperacer/terminal-typeracer", // GitLab repo with >40 stars.
+        "https://gitlab.com/hoptodesk/hoptodesk", // GitLab repo with 155 stars at time of writing
         "https://github.com/esp-rs", // Espressif Rust Organization (Organizations have no stars).
         "https://github.com/arkworks-rs", // Rust ecosystem for zkSNARK programming (Organizations have no stars)
         "https://marketplace.visualstudio.com/items?itemName=jinxdash.prettier-rust", // https://github.com/jinxdash/prettier-plugin-rust has >50 stars
