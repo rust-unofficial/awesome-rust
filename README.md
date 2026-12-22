@@ -1586,6 +1586,7 @@ See also [About Rust’s Machine Learning Community](https://medium.com/@autumn_
 * [tqwewe/kameo](https://github.com/tqwewe/kameo) - Fault-tolerant Async Actors Built on Tokio
 * [Xudong-Huang/may](https://github.com/Xudong-Huang/may) - Stackful coroutine library
 * [zonyitoo/coio-rs](https://github.com/zonyitoo/coio-rs) - A coroutine I/O library with a working-stealing scheduler
+* [rust-actor-framework](https://github.com/rust-actor-framework/rust-actor-framework) - Statically typed actor framework inspired by C++ CAF, with compile-time protocol macros, mixed sync/async dispatch, distributed messaging + TLS, and low-latency mailboxes. [![crates.io](https://img.shields.io/crates/v/rust-actor-framework.svg)](https://crates.io/crates/rust-actor-framework)
 
 ### Audio and Music
 
