@@ -109,6 +109,7 @@ lazy_static! {
         "https://github.com/shleder/vetto", // added per alternative popularity metrics clause (>8,000 monthly downloads on npm: https://www.npmjs.com/package/@shledery/vetto)
         "https://github.com/Ekin-Kahraman/rustscenic", // 3,557 PyPI downloads excluding mirrors, 2026-05-06 to 2026-10-25: https://pypistats.org/api/packages/rustscenic/overall?mirrors=false
         "https://github.com/pygrpc/pygrpc-native", // 5,685 PyPI downloads excluding mirrors, 2026-10-24 to 2026-11-10: https://pypistats.org/api/packages/pygrpc-native/overall?mirrors=false
+        "https://depot.dev/docs/packages/cargo", // closed-source hosted Cargo registry, so no repo to count; Depot's CLI (https://github.com/depot/cli) has >200 stars
         "https://github.com/Squirreljetpack/fist", // >2,000 npm downloads (https://www.npmjs.com/package/@squirreljetpack/fist) and >800 GitHub release downloads
         "https://github.com/dfbustosus/llmrace", // 4,901 PyPI downloads excluding mirrors, 2026-11-25 to 2026-12-20: https://pypistats.org/api/packages/llmrace/overall?mirrors=false
     ].iter().map(|s| s.to_string()).collect();
@@ -138,6 +139,7 @@ lazy_static! {
         "https://github.com/jameysharp/corrode",
         "https://github.com/ozkriff/awesome-quads",
         "https://github.com/rofrol/awesome-wgpu",
+        "https://depot.dev/docs/packages/cargo", // closed-source hosted Cargo registry
     ].iter().map(|s| s.to_string()).collect();
 }
 
