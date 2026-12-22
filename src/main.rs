@@ -81,7 +81,6 @@ lazy_static! {
         "https://pijul.org", // Uses it's own VCS at https://nest.pijul.com/pijul/pijul with 190 stars at last check
         "https://gitlab.com/veloren/veloren", // No direct gitlab support, but >1000 stars there
         "https://gitlab.redox-os.org/redox-os/redox", // 394 stars
-        "https://amp.rs", // https://github.com/jmacdonald/amp has 2.9k stars
         "https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb", // > 350k downloads
         "https://gitpod.io", // https://github.com/gitpod-io/gitpod has 4.7k stars
         "https://wiki.gnome.org/Apps/Builder", // https://gitlab.gnome.org/GNOME/gnome-builder has 133 stars
@@ -109,6 +108,7 @@ lazy_static! {
         "https://github.com/shleder/vetto", // added per alternative popularity metrics clause (>8,000 monthly downloads on npm: https://www.npmjs.com/package/@shledery/vetto)
         "https://github.com/Ekin-Kahraman/rustscenic", // 3,557 PyPI downloads excluding mirrors, 2026-05-06 to 2026-10-25: https://pypistats.org/api/packages/rustscenic/overall?mirrors=false
         "https://github.com/pygrpc/pygrpc-native", // 5,685 PyPI downloads excluding mirrors, 2026-10-24 to 2026-11-10: https://pypistats.org/api/packages/pygrpc-native/overall?mirrors=false
+        "https://github.com/Squirreljetpack/fist", // >2,000 npm downloads (https://www.npmjs.com/package/@squirreljetpack/fist) and >800 GitHub release downloads
     ].iter().map(|s| s.to_string()).collect();
 
     // Overrides for rust percentage. Most of these are "this is a tool for rust, but not written in rust", or closed source
@@ -771,10 +771,7 @@ async fn main() -> Result<()> {
                                 continue;
                             } else if CRATE_REGEX.is_match(&url) {
                                 let existing = popularity_data.cargo_downloads.get(&new_url);
-                                // Download counts only go up, so a cached count is only reused once it passes
-                                if let Some(downloads) = existing
-                                    && *downloads >= MINIMUM_CARGO_DOWNLOADS
-                                {
+                                if let Some(downloads) = existing {
                                     cargo_downloads = Some(*downloads);
                                 } else {
                                     let raw_downloads = get_downloads(&url).await;
