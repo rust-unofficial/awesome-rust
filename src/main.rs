@@ -1,11 +1,11 @@
 #![deny(warnings)]
 
-use anyhow::{Result, format_err};
+use anyhow::{Error, Result, bail, format_err};
 use chrono::{DateTime, Duration, Local};
 use diffy::create_patch;
 use futures::future::{BoxFuture, FutureExt, select_all};
 use lazy_static::lazy_static;
-use log::{debug, info, warn};
+use log::{debug, error, info, warn};
 use pulldown_cmark::{Event, Parser, Tag};
 use regex::Regex;
 use reqwest::{Client, StatusCode, Url, header, redirect::Policy};
@@ -265,7 +265,7 @@ fn is_github_api_rate_limit_resp(resp: &reqwest::Response) -> bool {
     resp.status().as_u16() == 403
 }
 
-async fn get_stars(github_url: &str) -> Option<u32> {
+async fn get_stars(github_url: &str) -> Result<Option<u32>, Error> {
     warn!("Downloading GitHub stars for {}", github_url);
     let rewritten = GITHUB_REPO_REGEX
         .replace_all(github_url, "https://api.github.com/repos/$org/$repo")
@@ -285,12 +285,12 @@ async fn get_stars(github_url: &str) -> Option<u32> {
         }
         Err(err) => {
             warn!("Error while getting {github_url}: {err}");
-            None
+            return Err(err.into());
         }
         Ok(resp) => {
             if resp.status().is_redirection() {
                 warn!("Hit redirect for {github_url}");
-                return None;
+                bail!("Hit redirect for {github_url}");
             }
             if is_github_api_rate_limit_resp(&resp) {
                 let raw = resp.text().await.unwrap();
@@ -301,15 +301,15 @@ async fn get_stars(github_url: &str) -> Option<u32> {
                 Ok(val) => val,
                 Err(err) => {
                     warn!("Error while getting {github_url}: {err} - {raw}");
-                    return None;
+                    return Err(err.into());
                 }
             };
             // Don't count archived ones
             if data.archived {
-                info!("Ignoring stars for {github_url} because it's archived");
-                Some(0)
+                warn!("Ignoring stars for {github_url} because it's archived");
+                bail!("{github_url} is archived");
             } else {
-                Some(data.stargazers_count)
+                Ok(Some(data.stargazers_count))
             }
         }
     }
@@ -691,7 +691,20 @@ async fn main() -> Result<()> {
                                         // Some will have overrides, so don't check the regex yet
                                         github_stars = Some(stars.stars)
                                     } else {
-                                        github_stars = get_stars(&github_url).await;
+                                        let github_stars = match get_stars(&github_url).await {
+                                            Ok(s) => s,
+                                            Err(e) => {
+                                                error!("Error: {e}");
+                                                if let Some(stars) = existing
+                                                    && (now - stars.updated_at)
+                                                        < *MAX_ALLOWED_FAILED
+                                                {
+                                                    Some(stars.stars)
+                                                } else {
+                                                    return Err(e);
+                                                }
+                                            }
+                                        };
                                         if let Some(raw_stars) = github_stars {
                                             popularity_data.github_stars.insert(
                                                 github_url.clone(),
