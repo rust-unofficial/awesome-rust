@@ -691,8 +691,27 @@ async fn main() -> Result<()> {
                                         // Some will have overrides, so don't check the regex yet
                                         github_stars = Some(stars.stars)
                                     } else {
-                                        let github_stars = match get_stars(&github_url).await {
-                                            Ok(s) => s,
+                                        github_stars = match get_stars(&github_url).await {
+                                            Ok(s) => {
+                                                if let Some(raw_stars) = s {
+                                                    popularity_data.github_stars.insert(
+                                                        github_url.clone(),
+                                                        GithubStars {
+                                                            stars: raw_stars,
+                                                            updated_at: now,
+                                                        },
+                                                    );
+                                                    if raw_stars >= required_stars {
+                                                        fs::write(
+                                                            "results/popularity.yaml",
+                                                            serde_yaml::to_string(
+                                                                &popularity_data,
+                                                            )?,
+                                                        )?;
+                                                    }
+                                                }
+                                                s
+                                            }
                                             Err(e) => {
                                                 error!("Error: {e}");
                                                 if let Some(stars) = existing
@@ -705,21 +724,6 @@ async fn main() -> Result<()> {
                                                 }
                                             }
                                         };
-                                        if let Some(raw_stars) = github_stars {
-                                            popularity_data.github_stars.insert(
-                                                github_url.clone(),
-                                                GithubStars {
-                                                    stars: raw_stars,
-                                                    updated_at: now,
-                                                },
-                                            );
-                                            if raw_stars >= required_stars {
-                                                fs::write(
-                                                    "results/popularity.yaml",
-                                                    serde_yaml::to_string(&popularity_data)?,
-                                                )?;
-                                            }
-                                        }
                                     }
                                 }
                                 if RUST_PERCENTAGE_OVERRIDE.contains(&new_url) {
