@@ -1800,6 +1800,7 @@ See also [About Rust’s Machine Learning Community](https://medium.com/@autumn_
 * [orium/archery](https://github.com/orium/archery) [[archery](https://crates.io/crates/archery)] - Library to abstract from `Rc`/`Arc` pointer types. [![build badge](https://github.com/orium/archery/workflows/CI/badge.svg)](https://github.com/orium/archery/actions?query=workflow%3ACI)
 * [orx-parallel](https://crates.io/crates/orx-parallel) - High performance, configurable and expressive parallel computation library.
 * [Rayon](https://github.com/rayon-rs/rayon) - A data parallelism library
+* [rust-actor-framework/rust-actor-framework](https://github.com/rust-actor-framework/rust-actor-framework) [[rust-actor-framework](https://crates.io/crates/rust-actor-framework)] - Statically typed actor framework inspired by C++ CAF with compile-time protocols, mixed sync/async dispatch, distributed messaging with TLS, and low-latency mailboxes [![CI](https://github.com/rust-actor-framework/rust-actor-framework/actions/workflows/ci-test-matrix.yml/badge.svg?branch=main)](https://github.com/rust-actor-framework/rust-actor-framework/actions/workflows/ci-test-matrix.yml)
 * [rustcc/coroutine-rs](https://github.com/rustcc/coroutine-rs) - Coroutine Library
 * [zonyitoo/coio-rs](https://github.com/zonyitoo/coio-rs) - Coroutine I/O
 
