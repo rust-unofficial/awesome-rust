@@ -8,15 +8,12 @@ use lazy_static::lazy_static;
 use log::{debug, info, warn};
 use pulldown_cmark::{Event, Parser, Tag};
 use regex::Regex;
-use reqwest::Response;
 use reqwest::{Client, StatusCode, Url, header, redirect::Policy};
 use serde::{Deserialize, Serialize};
 use std::collections::{BTreeMap, BTreeSet, HashMap};
 use std::env;
-use std::future::Future;
 use std::io::Write;
 use std::ops::Div;
-use std::pin::Pin;
 use std::sync::LazyLock;
 use std::time;
 use std::{cmp::Ordering, fs};
@@ -97,6 +94,7 @@ lazy_static! {
         "https://crates.io", // This one gets a free pass :)
         "https://cloudsmith.com/product/formats/cargo-registry", // First private cargo registry (https://cloudsmith.com/blog/worlds-first-private-cargo-registry-w-cloudsmith-rust/) and not much in the way of other options yet. See also https://github.com/rust-unofficial/awesome-rust/pull/1141#discussion_r688711555
         "https://gitlab.com/ttyperacer/terminal-typeracer", // GitLab repo with >40 stars.
+        "https://gitlab.com/hoptodesk/hoptodesk", // GitLab repo with 155 stars at time of writing
         "https://github.com/esp-rs", // Espressif Rust Organization (Organizations have no stars).
         "https://github.com/arkworks-rs", // Rust ecosystem for zkSNARK programming (Organizations have no stars)
         "https://marketplace.visualstudio.com/items?itemName=jinxdash.prettier-rust", // https://github.com/jinxdash/prettier-plugin-rust has >50 stars
@@ -108,7 +106,9 @@ lazy_static! {
         "https://github.com/shleder/vetto", // added per alternative popularity metrics clause (>8,000 monthly downloads on npm: https://www.npmjs.com/package/@shledery/vetto)
         "https://github.com/Ekin-Kahraman/rustscenic", // 3,557 PyPI downloads excluding mirrors, 2026-05-06 to 2026-10-25: https://pypistats.org/api/packages/rustscenic/overall?mirrors=false
         "https://github.com/pygrpc/pygrpc-native", // 5,685 PyPI downloads excluding mirrors, 2026-10-24 to 2026-11-10: https://pypistats.org/api/packages/pygrpc-native/overall?mirrors=false
+        "https://depot.dev/docs/packages/cargo", // closed-source hosted Cargo registry, so no repo to count; Depot's CLI (https://github.com/depot/cli) has >200 stars
         "https://github.com/Squirreljetpack/fist", // >2,000 npm downloads (https://www.npmjs.com/package/@squirreljetpack/fist) and >800 GitHub release downloads
+        "https://github.com/dfbustosus/llmrace", // 4,901 PyPI downloads excluding mirrors, 2026-11-25 to 2026-12-20: https://pypistats.org/api/packages/llmrace/overall?mirrors=false
     ].iter().map(|s| s.to_string()).collect();
 
     // Overrides for rust percentage. Most of these are "this is a tool for rust, but not written in rust", or closed source
@@ -136,6 +136,7 @@ lazy_static! {
         "https://github.com/jameysharp/corrode",
         "https://github.com/ozkriff/awesome-quads",
         "https://github.com/rofrol/awesome-wgpu",
+        "https://depot.dev/docs/packages/cargo", // closed-source hosted Cargo registry
     ].iter().map(|s| s.to_string()).collect();
 }
 
@@ -244,30 +245,6 @@ lazy_static! {
         Regex::new(r"(?P<repo>(\S+)(/\S+)?)(?P<crate> \[\S*\])? - (?P<desc>\S.+)").unwrap();
 }
 
-// TODO: Create a better request flow
-fn github_follow_redirect(
-    res: Response,
-) -> Pin<Box<dyn Future<Output = Result<Response, reqwest::Error>>>> {
-    if res.status().is_redirection() {
-        let location = res.headers().get("location").unwrap().to_str().unwrap();
-        let mut req = CLIENT.get(location);
-        if let Ok(username) = env::var("USERNAME_FOR_GITHUB") {
-            if let Ok(password) = env::var("TOKEN_FOR_GITHUB") {
-                // needs a token with at least public_repo scope
-                req = req.basic_auth(username, Some(password));
-            }
-        }
-        Box::pin(async move {
-            match req.send().await {
-                Ok(res) => github_follow_redirect(res).await,
-                Err(e) => Err(e),
-            }
-        })
-    } else {
-        Box::pin(async { Ok(res) })
-    }
-}
-
 #[derive(Deserialize, Debug)]
 struct GitHubStars {
     stargazers_count: u32,
@@ -310,13 +287,11 @@ async fn get_stars(github_url: &str) -> Option<u32> {
             warn!("Error while getting {github_url}: {err}");
             None
         }
-        Ok(ok) => {
-            let followed = github_follow_redirect(ok).await;
-            if let Err(err) = followed {
-                warn!("Error while following redirect for {github_url}: {err}");
+        Ok(resp) => {
+            if resp.status().is_redirection() {
+                warn!("Hit redirect for {github_url}");
                 return None;
             }
-            let resp = followed.unwrap();
             if is_github_api_rate_limit_resp(&resp) {
                 let raw = resp.text().await.unwrap();
                 panic!("API rate limit err for {github_url}: {raw}");
@@ -362,13 +337,11 @@ async fn get_rust_percentage(github_url: &str) -> Option<f64> {
             warn!("Error while getting {}: {}", github_url, err);
             None
         }
-        Ok(ok) => {
-            let followed = github_follow_redirect(ok).await;
-            if let Err(err) = followed {
-                warn!("Error while following redirect for {}: {}", github_url, err);
+        Ok(resp) => {
+            if resp.status().is_redirection() {
+                warn!("Hit redirect for {github_url}");
                 return None;
             }
-            let resp = followed.unwrap();
             if is_github_api_rate_limit_resp(&resp) {
                 let raw = resp.text().await.unwrap();
                 panic!("API rate limit err for {github_url}: {raw}");
