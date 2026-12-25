@@ -111,6 +111,7 @@ lazy_static! {
         "https://github.com/Squirreljetpack/fist", // >2,000 npm downloads (https://www.npmjs.com/package/@squirreljetpack/fist) and >800 GitHub release downloads
         "https://github.com/dfbustosus/llmrace", // 4,901 PyPI downloads excluding mirrors, 2026-11-25 to 2026-12-20: https://pypistats.org/api/packages/llmrace/overall?mirrors=false
         "https://github.com/BackWrite/BackWriteOSS", // 4,477 combined companion-package npm downloads, 2026-11-23 to 2026-12-22: CLI 2,464 https://api.npmjs.org/downloads/point/2026-11-23:2026-12-22/@backwrite/cli ; MCP 2,013 https://api.npmjs.org/downloads/point/2026-11-23:2026-12-22/@backwrite/mcp
+        "https://github.com/MertBak/battray", // 14,881 GitHub Release binary/installer downloads (23,994 total asset downloads): https://api.github.com/repos/MertBak/battray/releases and https://somsubhra.github.io/github-release-stats/?username=MertBak&repository=battray
     ].iter().map(|s| s.to_string()).collect();
 
     // Overrides for rust percentage. Most of these are "this is a tool for rust, but not written in rust", or closed source
