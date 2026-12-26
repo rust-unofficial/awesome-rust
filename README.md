@@ -1621,6 +1621,7 @@ See also [About Rust’s Machine Learning Community](https://medium.com/@autumn_
 * [hound](https://crates.io/crates/hound) - A WAV encoding and decoding library
 * [insomnimus/nodi](https://github.com/insomnimus/nodi) [[nodi](https://crates.io/crates/nodi)] - A library for playback and abstraction of MIDI files. [![build badge](https://github.com/insomnimus/nodi/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/insomnimus/nodi/actions)
 * [jhasse/ears](https://github.com/jhasse/ears) - A simple library to play Sounds and Musics, on top of OpenAL and libsndfile
+* [kent-tokyo/acorde](https://github.com/kent-tokyo/acorde) [[acorde](https://crates.io/crates/acorde)] - Music notation library for reading and writing MusicXML and MIDI, editing scores with undo/redo, and laying them out, with companion crates for SVG and PDF rendering, harmony analysis, and WebAssembly [![CI](https://github.com/kent-tokyo/acorde/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/kent-tokyo/acorde/actions/workflows/ci.yml)
 * [musitdev/portmidi-rs](https://github.com/musitdev/portmidi-rs) - [PortMidi](https://portmedia.sourceforge.net/portmidi/) bindings
 * [ozankasikci/rust-music-theory](https://github.com/ozankasikci/rust-music-theory) - Music theory library
 * [pdeljanov/Symphonia](https://github.com/pdeljanov/Symphonia) - Audio decoding and media demuxing library supporting AAC, FLAC, MP3, MP4, OGG, Vorbis, and WAV.
