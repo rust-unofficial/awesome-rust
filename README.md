@@ -4,6 +4,8 @@ A curated list of Rust code and resources.
 
 If you want to contribute, please read [this](CONTRIBUTING.md).
 
+You can also [search this list's GitHub repositories](https://browseawesome.com/lists/awesome-rust/) and filter them by topic or last update.
+
 <!-- BEGIN mktoc {"min_depth": 2} -->
 
 - [Applications](#applications)
