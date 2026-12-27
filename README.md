@@ -2,6 +2,8 @@
 
 A curated list of Rust code and resources.
 
+This list is also available in [Russian](README.ru.md).
+
 If you want to contribute, please read [this](CONTRIBUTING.md).
 
 <!-- BEGIN mktoc {"min_depth": 2} -->
