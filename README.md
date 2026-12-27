@@ -611,6 +611,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [pkgx](https://github.com/pkgxdev/pkgx) - Run anything. A composable package manager that makes the entire open source ecosystem available to your scripts.
 * [rebos](https://crates.io/crates/rebos) - A declarative way to automate package management on any linux distro [![crate](https://img.shields.io/crates/v/rebos?logo=rust)](https://crates.io/crates/rebos)
 * [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) - An app store and package manager for apps written in Rust, on Windows, macOS and Linux. Finds Rust alternatives to the programs you already use and installs them, checked against checksums, from a desktop app, a CLI or an MCP server [![CI](https://github.com/rustyardorg/rustyard/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rustyardorg/rustyard/actions/workflows/ci.yml)
+* [Zdgsd/rattle-pm](https://github.com/Zdgsd/rattle-pm) - cargo-rattle (in [rattle-pm](https://github.com/Zdgsd/rattle-pm)): package manager for proven code. Bazel fetch half (crates.bzl + MODULE.bazel + BUILD) plus a Python CLI half that builds, proves, and audits Rattle packages; contracts are proof obligations the prover adjudicates.
 
 ### Payments
 
@@ -1484,6 +1485,7 @@ See also [Rust Tools](https://rust-lang.org/tools/).
 * Mutation Testing
   * [cargo-mutants](https://github.com/sourcefrog/cargo-mutants) [[cargo-mutants](https://crates.io/crates/cargo-mutants)] - Finds inadequately tested code by injecting mutations, no source changes required. [![build badge](https://github.com/sourcefrog/cargo-mutants/actions/workflows/tests.yml/badge.svg?branch=main&event=push)](https://github.com/sourcefrog/cargo-mutants/actions/workflows/tests.yml?query=branch%3Amain)
   * [mutagen](https://github.com/llogiq/mutagen) [[mutagen](https://crates.io/crates/mutagen)] - A source-level mutation testing framework (nightly only)
+  * [Zdgsd/rattle-pm](https://github.com/Zdgsd/rattle-pm) - contract-mutate-rt (in [rattle-pm](https://github.com/Zdgsd/rattle-pm)): mutation testing for *contracts*. Drops or weakens each clause of a Rattle function's contract, rebuilds, and lets the prover verdict each mutant. The only mutation tool that mutates the guarantee itself: 288 mutants across Rattle's shipped examples, with a strength ladder (caught / survives / vacuous / inconsistent). Python 3, needs Bazel.
 * Property Testing and Fuzzing
   * [Ackee-Blockchain/trident](https://github.com/Ackee-Blockchain/trident) - Fuzzing framework for Solana smart contracts with manually-guided testing, flow-based sequences, and property-based validation
   * [proptest](https://crates.io/crates/proptest) - property testing framework inspired by the [Hypothesis](https://hypothesis.works/) framework for Python
