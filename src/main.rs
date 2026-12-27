@@ -113,6 +113,7 @@ lazy_static! {
         "https://github.com/BackWrite/BackWriteOSS", // 4,477 combined companion-package npm downloads, 2026-11-23 to 2026-12-22: CLI 2,464 https://api.npmjs.org/downloads/point/2026-11-23:2026-12-22/@backwrite/cli ; MCP 2,013 https://api.npmjs.org/downloads/point/2026-11-23:2026-12-22/@backwrite/mcp
         "https://github.com/MertBak/battray", // 14,881 GitHub Release binary/installer downloads (23,994 total asset downloads): https://api.github.com/repos/MertBak/battray/releases and https://somsubhra.github.io/github-release-stats/?username=MertBak&repository=battray
         "https://github.com/InnerWarden/inner-warden", // 2,154 npm downloads of the Rust binary package, 2026-11-26 to 2026-12-25: https://api.npmjs.org/downloads/point/2026-11-26:2026-12-25/innerwarden
+        "https://github.com/mstieblov/oxium", // 3,912 npm downloads (2026-11-27 to 2026-12-26): https://api.npmjs.org/downloads/point/2026-11-27:2026-12-26/oxium ; 2,664 PyPI downloads excluding mirrors: https://pypistats.org/api/packages/oxium/overall?mirrors=false
     ].iter().map(|s| s.to_string()).collect();
 
     // Overrides for rust percentage. Most of these are "this is a tool for rust, but not written in rust", or closed source
