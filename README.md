@@ -793,6 +793,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * WhatsApp
   * [imtaqin/waxum](https://github.com/imtaqin/waxum) - Self-hosted WhatsApp gateway exposing a REST API, webhooks, multi-session support and voice calls from a single static binary. [![CI](https://github.com/imtaqin/waxum/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/imtaqin/waxum/actions/workflows/ci.yml)
   * [karem505/whatRust](https://github.com/karem505/whatRust) - Lightweight unofficial WhatsApp Web desktop client for Linux, Windows and macOS, built with Tauri v2, with multi-account support and system tray
+  * [Ruchin-Audichya/velo](https://github.com/Ruchin-Audichya/velo) - Unofficial native WhatsApp desktop client for Windows, Linux and macOS, built with GPUI [![CI](https://github.com/Ruchin-Audichya/velo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Ruchin-Audichya/velo/actions/workflows/ci.yml)
 * XMPP
   * [lonewolf-im/lonewolf](https://github.com/lonewolf-im/lonewolf) - A standalone XMPP server [![CI](https://github.com/lonewolf-im/lonewolf/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lonewolf-im/lonewolf/actions/workflows/ci.yml)
 
