@@ -432,6 +432,8 @@ See also [crates matching keyword 'emulator'](https://crates.io/keywords/emulato
   * [touchHLE](https://github.com/touchHLE/touchHLE) - High-level emulator for iPhone OS apps
 * iPod
   * [clicky](https://github.com/daniel5151/clicky) - A clickwheel iPod emulator (WIP)
+* macOS
+  * [microlift/rosemary](https://github.com/microlift/rosemary) - Compatibility layer and high level emulator for running macOS applications across operating systems and architectures.
 * NES
   * [koute/pinky](https://github.com/koute/pinky) - A NES emulator
   * [pcwalton/sprocketnes](https://github.com/pcwalton/sprocketnes) - A NES emulator
