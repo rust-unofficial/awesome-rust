@@ -1483,6 +1483,7 @@ See also [Rust Tools](https://rust-lang.org/tools/).
 * Continuous Integration
   * [supercorp-ai/superci](https://github.com/supercorp-ai/superci) [[superci](https://crates.io/crates/superci)] - Open-source CI router for GitHub Actions: sends each job to the best mix of speed and cost across 25+ providers (GitHub's runners, Blacksmith, AWS, Cloudflare, Modal and more) and your own Mac, Linux and Windows computers [![Test](https://github.com/supercorp-ai/superci/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/supercorp-ai/superci/actions)
   * [trust](https://github.com/japaric/trust) - A Travis CI and AppVeyor template to test your Rust crate on 5 architectures and publish binary releases of it for Linux, macOS and Windows
+  * [z99wE/BloodClot](https://github.com/z99wE/BloodClot) - Offline test-report triage CLI + GitHub Action: failure groups, baseline diffs, ordered retry reconciliation and policy gates for JUnit, Go, Vitest and Playwright reports
 * Frameworks and Runners
   * [AlKass/polish](https://github.com/AlKass/polish) - Mini Testing/Test-Driven Framework [![Crates Package Status](https://img.shields.io/crates/v/polish.svg)](https://crates.io/crates/polish)
   * [bitfield/cargo-testdox](https://github.com/bitfield/cargo-testdox) [[cargo-testdox](https://crates.io/crates/cargo-testdox)] - Turns your Rust tests into docs [![CI](https://github.com/bitfield/cargo-testdox/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/bitfield/cargo-testdox/actions/workflows/ci.yml)
