@@ -2660,18 +2660,18 @@ See also [Are we game yet?](https://arewegameyet.rs)
 ### Template engine
 
 * Handlebars
-  * [sunng87/handlebars-rust](https://github.com/sunng87/handlebars-rust) - Handlebars template engine with inheritance, custom helper support.
-  * [zzau13/yarte](https://github.com/zzau13/yarte) - Yarte stands for **Y**et **A**nother **R**ust **T**emplate **E**ngine, is the fastest template engine.
+  * [sunng87/handlebars-rust](https://github.com/sunng87/handlebars-rust) - Loads Handlebars templates at runtime and supports inheritance and custom helpers.
+  * [zzau13/yarte](https://github.com/zzau13/yarte) - Compiles templates with Handlebars-like syntax at build time.
 * HTML
-  * [askama](https://github.com/askama-rs/askama) - template rendering engine based on Jinja
-  * [kaj/ructe](https://github.com/kaj/ructe) - HTML template system
-  * [Keats/tera](https://github.com/Keats/tera) - template engine based on Jinja2 and the Django template language. [![Actions Status](https://github.com/Keats/tera/workflows/ci/badge.svg?branch=master)](https://github.com/Keats/tera/actions)
+  * [askama](https://github.com/askama-rs/askama) - Compiles Jinja-style templates at build time.
+  * [kaj/ructe](https://github.com/kaj/ructe) - Compiles HTML templates into Rust code at build time.
+  * [Keats/tera](https://github.com/Keats/tera) - Loads templates at runtime and uses syntax based on Jinja2 and the Django template language. [![Actions Status](https://github.com/Keats/tera/workflows/ci/badge.svg?branch=master)](https://github.com/Keats/tera/actions)
   * [lambda-fairy/maud](https://github.com/lambda-fairy/maud) - compile-time HTML templates
-  * [mitsuhiko/minijinja](https://github.com/mitsuhiko/minijinja) [[minijinja](https://crates.io/crates/minijinja)] - minimal dependency template engine based on Jinja2. [![Tests](https://img.shields.io/github/actions/workflow/status/mitsuhiko/minijinja/tests.yml?branch=main&logo=github)](https://github.com/mitsuhiko/minijinja/actions/workflows/tests.yml)
+  * [mitsuhiko/minijinja](https://github.com/mitsuhiko/minijinja) [[minijinja](https://crates.io/crates/minijinja)] - Loads Jinja2-style templates at runtime and has minimal dependencies. [![Tests](https://img.shields.io/github/actions/workflow/status/mitsuhiko/minijinja/tests.yml?branch=main&logo=github)](https://github.com/mitsuhiko/minijinja/actions/workflows/tests.yml)
   * [rshtml/rshtml](https://github.com/rshtml/rshtml) [[rshtml](https://crates.io/crates/rshtml)] - RsHtml: Compile-time, type-safe, lightweight template engine that embeds Rust in HTML and HTML in Rust.
   * [Stebalien/horrorshow-rs](https://github.com/Stebalien/horrorshow-rs) - compile-time HTML templates
 * Mustache
-  * [rustache/rustache](https://github.com/rustache/rustache) - a Rust implementation of the Mustache spec
+  * [rustache/rustache](https://github.com/rustache/rustache) - Accepts Mustache template source at runtime.
 
 ### Text processing
 
