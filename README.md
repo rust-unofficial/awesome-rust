@@ -838,6 +838,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [eza-community/eza](https://github.com/eza-community/eza) - A replacement for 'ls'
 * [fish-shell/fish-shell](https://github.com/fish-shell/fish-shell) - The user-friendly command line shell
 * [fork](https://github.com/immortal/fork) - Library for creating a new process detached from the controlling terminal (daemon)
+* [fruyorsan/Kiro](https://github.com/fruyorsan/Kiro) - Taskbar replacement for Windows 10/11 and Linux with a dynamic-island notch, dock, live seasonal themes, and automatic fullscreen game boost.
 * [fselect](https://crates.io/crates/fselect) - Find files with SQL-like queries
 * [git-ai-project/git-ai](https://github.com/git-ai-project/git-ai) - A git extension that tracks AI-generated code in your repositories, linking lines to the agent, model, and transcripts.
 * [gitbutlerapp/gitbutler](https://github.com/gitbutlerapp/gitbutler) - A modern Git-based version control interface with both a GUI and CLI built from the ground up for AI-powered workflows.
