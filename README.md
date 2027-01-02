@@ -140,6 +140,7 @@ You can also [search this list's GitHub repositories](https://browseawesome.com/
 * [arwidcool/BetterSPICE](https://github.com/arwidcool/BetterSPICE) - Free circuit simulator that runs while you draw, with SPICE analyses checked against ngspice. Rust engine that also compiles to WebAssembly, desktop app built with Tauri.
 * [asm-cli-rust](https://github.com/cch123/asm-cli-rust) - An interactive assembly shell.
 * [Aster-Privacy/Aster-Mail](https://github.com/Aster-Privacy/Aster-Mail) - Private, end-to-end encrypted email with post-quantum protection, PGP, aliases, and custom domains. Desktop app built with Tauri.
+* [CantaBoxGui](https://github.com/KnifelfStudio/cantabox-gui) - A cross-platform desktop proxy client built with Rust and Slint, no WebView; dual mihomo/sing-box cores, UI process exits on window close to release memory. [GPL-3.0]
 * [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) - A cross-platform, modern Clash GUI based on tauri & rust, supporting Windows, macOS, and Linux.
 * [cloudflare/boringtun](https://github.com/cloudflare/boringtun) - A Userspace WireGuard VPN Implementation [![build badge](https://img.shields.io/crates/v/boringtun.svg)](https://crates.io/crates/boringtun)
 * [daedlock/hyperbox](https://github.com/daedlock/hyperbox) - Email and calendar client for Gmail, Outlook, iCloud and any IMAP account, with offline search and HTML mail drawn on the GPU without a web view, built with Qt/QML
