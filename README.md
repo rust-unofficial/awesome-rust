@@ -839,6 +839,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [eza-community/eza](https://github.com/eza-community/eza) - A replacement for 'ls'
 * [fish-shell/fish-shell](https://github.com/fish-shell/fish-shell) - The user-friendly command line shell
 * [fork](https://github.com/immortal/fork) - Library for creating a new process detached from the controlling terminal (daemon)
+* [fruyorsan/Kiro](https://github.com/fruyorsan/Kiro) - Taskbar replacement for Windows 10/11 and Linux with a dynamic-island notch, dock, live seasonal themes, and automatic fullscreen game boost.
 * [fselect](https://crates.io/crates/fselect) - Find files with SQL-like queries
 * [git-ai-project/git-ai](https://github.com/git-ai-project/git-ai) - A git extension that tracks AI-generated code in your repositories, linking lines to the agent, model, and transcripts.
 * [gitbutlerapp/gitbutler](https://github.com/gitbutlerapp/gitbutler) - A modern Git-based version control interface with both a GUI and CLI built from the ground up for AI-powered workflows.
@@ -2259,6 +2260,7 @@ See also [Are we game yet?](https://arewegameyet.rs)
 * Entity-Component Systems (ECS)
   * [amethyst/specs](https://github.com/amethyst/specs) - Specs Parallel ECS
   * [legion](https://github.com/amethyst/legion) - A feature rich high performance ECS library with minimal boilerplate [![build badge](https://github.com/amethyst/legion/workflows/CI/badge.svg?branch=master)](https://github.com/amethyst/legion/actions)
+  * [leudz/shipyard](https://github.com/leudz/shipyard) [[shipyard](https://crates.io/crates/shipyard)] - Entity Component System focused on usability and flexibility
   * [Ralith/hecs](https://github.com/Ralith/hecs) [[hecs](https://crates.io/crates/hecs)] - A handy, fast and minimal ECS library
 * Game Engines
   * [AscendingCreations/AscendingGraphics](https://github.com/AscendingCreations/AscendingGraphics) - A 2D Rendering Framework using WGPU and Winit. - [![Crates.io](https://img.shields.io/crates/v/ascending_graphics.svg)](https://crates.io/crates/ascending_graphics) [![license](https://img.shields.io/crates/l/ascending_graphics.svg)](https://github.com/AscendingCreations/AscendingGraphics/blob/main/LICENSE.MIT) [![Crates.io](https://img.shields.io/crates/d/ascending_graphics.svg)](https://crates.io/crates/ascending_graphics)
