@@ -761,6 +761,12 @@ async fn main() -> Result<()> {
                                                     serde_yaml::to_string(&popularity_data)?,
                                                 )?;
                                             }
+                                        } else if let Some(rust_percentage) =
+                                            existing_github_rust_percentage
+                                            && (now - rust_percentage.updated_at)
+                                                < *MAX_ALLOWED_FAILED
+                                        {
+                                            github_rust_percentage = Some(rust_percentage.percent);
                                         }
                                     }
                                 }
