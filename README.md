@@ -2259,6 +2259,7 @@ See also [Are we game yet?](https://arewegameyet.rs)
 * Entity-Component Systems (ECS)
   * [amethyst/specs](https://github.com/amethyst/specs) - Specs Parallel ECS
   * [legion](https://github.com/amethyst/legion) - A feature rich high performance ECS library with minimal boilerplate [![build badge](https://github.com/amethyst/legion/workflows/CI/badge.svg?branch=master)](https://github.com/amethyst/legion/actions)
+  * [leudz/shipyard](https://github.com/leudz/shipyard) [[shipyard](https://crates.io/crates/shipyard)] - Entity Component System focused on usability and flexibility
   * [Ralith/hecs](https://github.com/Ralith/hecs) [[hecs](https://crates.io/crates/hecs)] - A handy, fast and minimal ECS library
 * Game Engines
   * [AscendingCreations/AscendingGraphics](https://github.com/AscendingCreations/AscendingGraphics) - A 2D Rendering Framework using WGPU and Winit. - [![Crates.io](https://img.shields.io/crates/v/ascending_graphics.svg)](https://crates.io/crates/ascending_graphics) [![license](https://img.shields.io/crates/l/ascending_graphics.svg)](https://github.com/AscendingCreations/AscendingGraphics/blob/main/LICENSE.MIT) [![Crates.io](https://img.shields.io/crates/d/ascending_graphics.svg)](https://crates.io/crates/ascending_graphics)
